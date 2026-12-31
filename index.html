@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handmade Hub | Made with Love</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">handmade<span>hub.</span></a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Explore</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
+            <a href="#seller" class="nav-button">Become a Creator ↗</a>
+            <button class="cart-button" id="cartToggle">
+                🛒 Cart (<span id="cartCount">0</span>)
+            </button>
+        </nav>
+    </header>
+    <!-- Shopping Cart Panel -->
+<div class="cart-panel" id="cartPanel">
+
+    <div class="cart-header">
+        <h2>Your Demo Cart 🛒</h2>
+        <button id="closeCart">✕</button>
+    </div>
+
+    <div id="cartItems">
+        <p>Your cart is empty!</p>
+    </div>
+
+    <div class="cart-footer">
+        <h3>Total: ₹<span id="cartTotal">0</span></h3>
+        <p class="demo-note">
+            Demo only. No real purchases or payments.
+        </p>
+        <button id="clearCart">Clear Cart</button>
+    </div>
+
+</div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">UNIQUE • CREATIVE • HANDMADE</p>
+                <h1>Made by hand.<br>Made with <span>heart.</span></h1>
+                <p class="hero-text">
+                    Discover beautiful handmade creations and support
+                    the talented people behind every little detail.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#products" class="primary-btn">Explore Collection ↗</a>
+                    <a href="#seller" class="secondary-btn">Start Selling</a>
+                </div>
+                <p class="hero-note">A little creativity makes the world more beautiful.</p>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=1000"
+                     alt="Creative handmade craft workspace">
+                <div class="image-label">
+                    <span>✳</span>
+                    Crafted with love
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">FIND YOUR FAVOURITE</p>
+                    <h2>Explore categories</h2>
+                </div>
+                <p>Little things, made with big love.</p>
+            </div>
+
+            <div class="category-grid">
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=500" alt="Handmade pottery">
+                    <h3>Home Decor</h3>
+                    <span>Discover more ↗</span>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=500" alt="Handmade accessories">
+                    <h3>Accessories</h3>
+                    <span>Discover more ↗</span>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1604881988758-f76ad2f7aac1?w=500" alt="Handmade art">
+                    <h3>Art & Crafts</h3>
+                    <span>Discover more ↗</span>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=500" alt="Handmade gifts">
+                    <h3>Gifting</h3>
+                    <span>Discover more ↗</span>
+                </a>
+            </div>
+        </section>
+
+<!-- Products -->
+<section class="products section" id="products">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">HANDPICKED FOR YOU</p>
+            <h2>Explore creations</h2>
+        </div>
+        <p>Find something made with love.</p>
+    </div>
+
+    <!-- Search -->
+    <div class="product-search">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search handmade products..."
+          >
+        <span>⌕</span>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="filter-buttons">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Home Decor">Home Decor</button>
+        <button class="filter-btn" data-category="Accessories">Accessories</button>
+        <button class="filter-btn" data-category="Art & Crafts">Art & Crafts</button>
+        <button class="filter-btn" data-category="Gifting">Gifting</button>
+    </div>
+
+    <!-- Product Cards -->
+    <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="Accessories">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600" alt="Everyday Essentials">
+                <span class="product-tag">Popular</span>
+            </div>
+            <div class="product-info">
+                <p class="product-category">Accessories</p>
+                <h3>Everyday Essentials</h3>
+                <div class="product-bottom">
+                    <span>₹299</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <button class="details-btn" data-name="Everyday Essentials" data-category="Accessories" data-price="299" data-description="A stylish sample accessory for everyday use.">View Details ↗</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="Home Decor">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?w=600" alt="Little Home Treasures">
+            </div>
+            <div class="product-info">
+                <p class="product-category">Home Decor</p>
+                <h3>Little Home Treasures</h3>
+                <div class="product-bottom">
+                    <span>₹449</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <button class="details-btn" data-name="Little Home Treasures" data-category="Home Decor" data-price="449" data-description="A decorative sample piece to add charm to your home.">View Details ↗</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="Gifting">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600" alt="Bloom with Love">
+                <span class="product-tag">New</span>
+            </div>
+            <div class="product-info">
+                <p class="product-category">Gifting</p>
+                <h3>Bloom with Love</h3>
+                <div class="product-bottom">
+                    <span>₹349</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <button class="details-btn" data-name="Bloom with Love" data-category="Gifting" data-price="349" data-description="A beautiful sample floral gift for special moments.">View Details ↗</button>
+            </div>
+        </article>
+
+        <article class="product-card" data-category="Art & Crafts">
+            <div class="product-image">
+                <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600" alt="Creative Art Studio">
+            </div>
+            <div class="product-info">
+                <p class="product-category">Art & Crafts</p>
+                <h3>Creative Art Studio</h3>
+                <div class="product-bottom">
+                    <span>₹599</span>
+                    <button class="add-btn">+</button>
+                </div>
+                <button class="details-btn" data-name="Creative Art Studio" data-category="Art & Crafts" data-price="599" data-description="An artistic sample creation for creative spaces.">View Details ↗</button>
+            </div>
+        </article>
+
+    </div>
+
+    <p class="no-results" id="noResults">No products found. Try another search!</p>
+    <p class="demo-note">Demo products only. Not available for actual purchase.</p>
+
+</section>
+
+<!-- Product Details Popup -->
+<div class="modal" id="productModal">
+    <div class="modal-content">
+        <button class="close-modal" id="closeModal">×</button>
+        <p class="eyebrow">PRODUCT DETAILS</p>
+        <h2 id="modalName"></h2>
+        <p id="modalCategory"></p>
+        <h3 id="modalPrice"></h3>
+        <p id="modalDescription"></p>
+        <p class="demo-note">This is a sample product in our demo marketplace.</p>
+    </div>
+</div>
+
+
+        <!-- Seller Section -->
+        <section class="seller-section" id="seller">
+            <div class="seller-content">
+                <p class="eyebrow">HAVE SOMETHING TO SHARE?</p>
+                <h2>Your creativity<br>deserves a <span>space.</span></h2>
+                <p>
+                    Turn your passion into something more.
+                    Showcase your handmade creations and connect
+                    with people who love what you make.
+                </p>
+                <a href="mailto:hello@handmadehub.example" class="primary-btn">Become a Creator ↗</a>
+            </div>
+            <div class="seller-decoration">✳</div>
+        </section>
+
+        <!-- About -->
+        <section class="about section" id="about">
+            <p class="eyebrow">OUR LITTLE WORLD</p>
+            <h2>Every handmade piece<br>has a <span>story.</span></h2>
+            <p>
+                Handmade Hub is a space that celebrates creativity,
+                individuality and the beauty of things made by hand.
+                We believe every creator deserves to be discovered.
+            </p>
+        </section>
+        <!-- Seller Dashboard -->
+         <section id="seller" class="seller-section">
+                <div class="section-heading">
+                    <span class="eyebrow">CREATOR SPACE</span>
+                    <h2>Seller Dashboard</h2>
+                    <p>Manage your handmade product listings.</p>
+                </div>
+                <div class="seller-dashboard">
+                    <div class="seller-form">
+                        <h3>Add a New Product</h3>
+                        <form id="productForm">
+                            <label>Product Name</label>
+                            <input type="text" id="newProductName"
+                            placeholder="Enter product name" required>
+                            <label>Product Price (₹)</label>
+                            <input type="number" id="newProductPrice"
+                            placeholder="Enter price" min="1" required>
+                            <label>Category</label>
+                            <select id="newProductCategory" required>
+                                <option value="">Choose category</option>
+                                <option value="Home Decor">Home Decor</option>
+                                <option value="Accessories">Accessories</option>
+                                <option value="Art & Crafts">Art & Crafts</option>
+                                <option value="Gifting">Gifting</option>
+                            </select>
+                            <label>Product Description</label>
+                            <textarea id="newProductDescription"
+                            placeholder="Describe your product" required></textarea>
+                            <button type="submit">Add Product +</button>
+ 
+                       </form>
+                    </div>
+                    <div class="seller-products">
+                        <h3>Your Listed Products</h3>
+                        <div id="sellerProductList">
+                            <p>No products added yet.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#home" class="logo">handmade<span>hub.</span></a>
+        <p>Made with creativity, for creators. © <span id="year"></span> Handmade Hub.</p>
+        <a href="#home" class="back-top">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+<script src="script.js"></script>
+</html>
